@@ -24,6 +24,8 @@
     ["meieki", 4800],
     ["sakaihigashi", 4800],
     ["roppongi", 4800],
+    ["toyonaka", 4800],
+    ["takarazuka", 4800],
   ]);
 
   const stores = new URLSearchParams(window.location.search).getAll("src_store");
